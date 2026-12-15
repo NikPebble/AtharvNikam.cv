@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atharv Nikam | Sound Engineer, DJ and Founder</title>
+<meta name="claude:search" content="Portfolio website of a sound engineer and DJ, showing an event company, venue sound design, live sound work, education and contact links. Stage-style design with moving light beams and a touch-reactive level meter.">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f5f3fa;--card:#fff;--ink:#1d1730;--mute:#645d78;--a:#c0266d;--b:#0b7f78;--stage:#110b1f;--on:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#171028;--card:#221a39;--ink:#f4f0ff;--mute:#b6adcf;--a:#ff5c9d;--b:#3de0d0}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#171028;--card:#221a39;--ink:#f4f0ff;--mute:#b6adcf;--a:#ff5c9d;--b:#3de0d0}
+*{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 "Instrument Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Syne,system-ui,sans-serif;line-height:1.1}
+header{position:relative;overflow:hidden;background:var(--stage);color:var(--on);text-align:center;padding-top:56px}
+header::before,header::after{content:"";position:absolute;top:-20px;width:70%;height:110%;background:linear-gradient(#ff5c9d88,transparent 85%);clip-path:polygon(46% 0,54% 0,100% 100%,0 100%);transform-origin:top;animation:sway 7s ease-in-out infinite alternate;pointer-events:none}
+header::before{left:-20%}
+header::after{right:-20%;background:linear-gradient(#3de0d077,transparent 85%);animation-delay:-7s}
+@keyframes sway{from{transform:rotate(-18deg)}to{transform:rotate(18deg)}}
+header>*{position:relative;z-index:1}
+h1{font-size:clamp(2.1rem,9vw,3.8rem);font-weight:800;padding:0 16px}
+header p{font-size:1rem;padding:10px 24px 14px;opacity:.9}
+.btns{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:6px 16px}
+.btns a{border:1px solid currentColor;border-radius:99px;padding:8px 20px;text-decoration:none;font-weight:600}
+header .btns a{color:var(--on)}
+canvas{display:block;width:100%;height:110px;margin-top:22px;touch-action:pan-y}
+.wrap{max-width:680px;margin:auto;padding:0 20px}
+nav{display:flex;gap:8px;overflow-x:auto;padding:18px 0 4px;scrollbar-width:none}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:.9rem;border:1px solid color-mix(in srgb,var(--ink) 20%,transparent);border-radius:99px;padding:5px 14px}
+nav a:hover{border-color:var(--a);color:var(--a)}
+a{color:var(--a);text-underline-offset:4px;overflow-wrap:anywhere}
+section{padding-top:40px}
+h2{font-size:1.7rem;margin-bottom:18px}
+h2::after{content:"";display:block;width:54px;height:4px;margin-top:8px;border-radius:4px;background:linear-gradient(90deg,var(--b),var(--a))}
+article{position:relative;overflow:hidden;background:var(--card);border-radius:16px;padding:20px 20px 20px 24px;margin-bottom:14px;box-shadow:0 8px 28px #1a0b3a1a}
+article::before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:linear-gradient(var(--b),var(--a))}
+h3{font-size:1.15rem}
+small{display:block;color:var(--mute);font-size:.9rem;margin:4px 0 8px}
+ul{padding-left:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
+.chips li{background:var(--card);border:1px solid var(--b);border-radius:99px;padding:6px 14px}
+footer{text-align:center;color:var(--mute);padding:48px 16px}
+@media (prefers-reduced-motion:reduce){header::before,header::after{animation:none}html{scroll-behavior:auto}}
+</style></head><body>
+<header>
+<h1>Atharv Nikam</h1>
+<p>Sound engineer, DJ (Nik Music) and founder of No Filter</p>
+<div class="btns"><a href="https://www.linkedin.com/in/atharv-nikam-b38689358" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:atharvnikam6307@gmail.com">Email</a><a href="tel:+917841874437">Call</a></div>
+<canvas id="c" aria-hidden="true"></canvas>
+</header>
+<div class="wrap">
+<nav><a href="#about">About</a><a href="#education">Education</a><a href="#founder">Founder</a><a href="#live-sound">Live sound</a><a href="#events">Events</a><a href="#nik-music">Nik Music</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<main>
+<section id="about"><h2>About me</h2><p>Sound engineering student at The Audio Guys (TAG) Institute, Mumbai, with hands-on experience in front-of-house (FOH) and monitor engineering, venue sound and lighting design, event production and DJing. Founder of the event firm No Filter and AV System Integrator for The Bottles Lounge, Kolhapur, with a key role in building it.</p></section>
+<section id="education"><h2>Education</h2>
+<article><h3>Diploma in Sound Engineering and Certificate in Live Sound</h3><small>The Audio Guys (TAG) Institute, Andheri West, Mumbai, currently pursuing</small></article>
+<article><h3>10th Standard, 72%</h3><small>Dr. D. Y. Patil Shantiniketan School, Kolhapur, completed</small></article></section>
+<section id="founder"><h2>Founder and owner</h2>
+<article><h3>Founder, No Filter</h3><small>Event organising firm, 1.5 years, currently active</small><p>Instagram: <a href="https://www.instagram.com/no.f1lter_" target="_blank" rel="noopener">@no.f1lter_</a></p><ul><li>Hosted and curated 10+ parties in Mumbai, Pune and Kolhapur.</li><li>Collaborated with multiple lounges and clubs.</li><li>Oversaw end-to-end production, marketing, social media management and successful execution.</li></ul></article>
+<article><h3>Owner and AV System Integrator, The Bottles Lounge</h3><small>Kolhapur</small><ul><li>Play a key role in building up the family-owned lounge.</li><li>Main AV integrator for sound and lighting.</li><li>Personally designed the sound and pro lighting setup, from sourcing equipment to placing every speaker and light.</li><li>Personally tuned the entire venue, delivering an end-to-end solution.</li><li>Brought No Filter on board as the lounge’s promoter.</li></ul></article></section>
+<section id="live-sound"><h2>Live sound</h2>
+<article><h3>FOH and Monitor Engineer</h3><small>Comic Con India, Navi Mumbai</small>Handled front-of-house and monitor engineering for Bigg Smoke and Alter Emizan.</article>
+<article><h3>Tech and FOH Engineer</h3><small>Cypher contest, Vasai-Virar</small>Served as tech and front-of-house engineer for the contest organised by 303 Bhaltascene.</article></section>
+<section id="events"><h2>Event supervision</h2>
+<article><h3>Event Supervisor, IFP Festival Season 16</h3><small>Last Rope, Mumbai, October 2025</small><ul><li>Managed the entire Stage 3 unit, supervising operations and keeping the event flowing.</li><li>Handled the Artist Management unit.</li><li>Trained and closely supervised 20 volunteers.</li></ul></article></section>
+<section id="nik-music"><h2>Nik Music</h2>
+<article><h3>Multi-Genre DJ</h3><small>Hobby and side pursuit, currently active</small><ul><li>Delivered unforgettable nights with a well-crafted blend of music at every gig.</li><li>Played at multiple events, venues, clubs, bars, house parties and more.</li></ul></article></section>
+<section id="skills"><h2>Core skills</h2><ul class="chips"><li>AV system integration</li><li>FOH engineering</li><li>Monitor engineering</li><li>Sound sourcing, placement and tuning</li><li>Pro lighting design</li><li>End-to-end production</li><li>Stage supervision</li><li>Artist management</li><li>Volunteer training</li><li>Multi-genre DJing</li><li>Event curation and hosting</li><li>Marketing and social media</li><li>Venue and artist collaboration</li></ul></section>
+<section id="achievements"><h2>Achievements</h2><article><ul><li>Gold medallist in badminton and swimming at the School Olympics.</li><li>Winner of a skateboarding and roller skating championship.</li><li>Built a team and founded a company.</li><li>Collaborated with many artists and partners.</li></ul></article></section>
+<section id="contact"><h2>Contact</h2><article><p>Phone: <a href="tel:+917841874437">+91 78418 74437</a></p><p>Email: <a href="mailto:atharvnikam6307@gmail.com">atharvnikam6307@gmail.com</a></p><p>LinkedIn: <a href="https://www.linkedin.com/in/atharv-nikam-b38689358" target="_blank" rel="noopener">atharv-nikam-b38689358</a></p><p>No Filter on Instagram: <a href="https://www.instagram.com/no.f1lter_" target="_blank" rel="noopener">@no.f1lter_</a></p></article></section>
+</main>
+</div>
+<footer>Atharv Nikam, Nik Music and No Filter</footer>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;let w,h,p=-999,t=0;
+function size(){const d=devicePixelRatio||1;w=c.clientWidth;h=c.clientHeight;c.width=w*d;c.height=h*d;x.setTransform(d,0,0,d,0,0)}
+function draw(){t+=.02;x.clearRect(0,0,w,h);[['#3de0d0',1,0,3],['#ff5c9d',1.6,2,2.5],['#ffffff',2.3,4,1]].forEach(([col,f,o,lw])=>{x.beginPath();for(let i=0;i<=w;i+=3){const env=Math.sin(Math.PI*i/w),near=Math.exp(-(((i-p)/60)**2));x.lineTo(i,h/2+Math.sin(i*.025*f+t*3+o)*Math.sin(i*.006-t+o)*h*.3*env+Math.sin(i*.12+t*9)*near*h*.18)}x.strokeStyle=x.shadowColor=col;x.lineWidth=lw;x.shadowBlur=12;x.stroke()});if(!still)requestAnimationFrame(draw)}
+c.onpointermove=c.onpointerdown=e=>p=e.offsetX;c.onpointerleave=c.onpointercancel=()=>p=-999;
+addEventListener('resize',()=>{size();if(still)draw()});size();draw();
+</script>
+</body></html>
